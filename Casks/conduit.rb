@@ -4,21 +4,21 @@ cask "conduit" do
 
   on_macos do
     on_arm do
-      sha256 "715a3761008dbcbb758ffefa944eae071e00eea31050b42c305b342a32668238"
+      sha256 "1edfbf5581c6d49d0be033be32960806b9b79982d922363412551fbd0adafbbc"
       url "https://github.com/nicola-strappazzon/conduit/releases/download/v#{version}/conduit_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ecc592bb5961d175a253dc4a92454f4d262b00e5c995d7f7fedc0d04452e5412"
+      sha256 "a521b9912081a7365a48ab8bc7006c9f63b98e43f83116223878a86743dddddc"
       url "https://github.com/nicola-strappazzon/conduit/releases/download/v#{version}/conduit_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "0685a14a302b05bb6add5437f78326c0beb9371835f224c59d382e956abfb752"
+      sha256 "60d212f40bac8c39aa0210685a4f71605e7a3e975ec6b83e73800d9ec9855c6f"
       url "https://github.com/nicola-strappazzon/conduit/releases/download/v#{version}/conduit_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0876eece89fb7603e24faa01d5579c05aa52006d534479671651b18a18bfdcf8"
+      sha256 "0addfc0145657657db4f88cd74bb5ddbe54fdc3eccd64796b52334a49c556331"
       url "https://github.com/nicola-strappazzon/conduit/releases/download/v#{version}/conduit_linux_amd64.tar.gz"
     end
   end
